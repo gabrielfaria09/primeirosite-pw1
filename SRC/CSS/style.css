@@ -1,0 +1,278 @@
+/*Definições universais de fonte e tipo de rolagem*/
+
+html{
+  scroll-behavior: smooth;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+/*Estilização da barra de navegação principal*/
+
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  background: linear-gradient(to right, #3b2416, #7a4b2b);
+  color: #f7efe6;
+}
+
+/*Estilização dos links da barra de navegação e dos demais links*/
+
+nav a:link,nav a:visited, aside a:link, aside a:visited, .Conteúdo a:link, .Conteúdo a:visited, .Complementos a:link, .Complementos a:visited {
+  color: sienna;
+  text-decoration:none;
+  letter-spacing: 0.2rem;
+  text-shadow: 1px 1px snow, 2px 2px saddlebrown;
+}
+
+/*Estilização da logotipo presente na barra de navegação*/
+
+.Título{
+  position: fixed;
+  top: -10px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+  color: sienna;
+}
+
+/*Barra de navegação secundária presente nos artigos*/
+
+aside{
+  position: fixed;
+  top: 64px;
+  left: 0;
+  width: 100%;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  background-color: #422606;
+  color: #f7efe6;
+}
+
+/*Estilização dos links presentes no corpo da página*/
+
+.Conteúdo a:link, .Conteúdo a:visited {
+  color: sienna;
+  text-decoration:none;
+  letter-spacing: 0.2rem;
+  font-size: 2rem;
+  text-shadow: 1px 1px snow, 2px 2px saddlebrown;
+}
+
+/*Estilização do fundo da página e do posicionamento dos itens*/
+
+body {
+  background: linear-gradient( #f8efe4 0%, antiquewhite 45%, #dec5a8 100%);
+  color: saddlebrown;
+  place-items: center;
+  padding:5rem 2rem 2rem 2rem;
+}
+
+/*Estilização do conteúdo principal, a seção central ao meio do body*/
+
+main {
+  width: 100%;
+  max-width: 1100px;
+  background: linear-gradient(snow, whitesmoke);
+  box-shadow: 0 24px 60px saddlebrown;
+}
+
+/*Estilização da logotipo completa, a que está dentro do main*/
+
+header {
+  padding: 4rem 3rem 4rem 3rem;
+  text-align: center;
+  background: linear-gradient(snow, whitesmoke);
+}
+
+/*Estilização do título da logo*/
+
+header h1{
+  font-size: 5rem;
+  letter-spacing: 0.3em;
+  line-height: 1.05;
+  margin-bottom: 1rem;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+  color: sienna;
+}
+
+/*Estilização do slogan da logo*/
+
+header p {
+  font-size: 2rem;
+  margin: 1.5rem 1rem 0rem 1rem;
+  line-height: 1.85;
+  color: sienna;
+  letter-spacing: 0.08em;
+  padding: 1rem 4rem 1rem 4rem;
+}
+
+/*Espaçamento entre a imaqem e o título */
+
+.Logotipo{
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+}
+
+/*Logotipo*/
+
+#imagem1{
+  width: 150px;
+  height: 150px;
+}
+
+/*Fundo e posicionamento interno das divs que comportam imagens*/
+
+figure{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: linear-gradient(to right, #3b2416, #7a4b2b);
+  padding: 20px;
+  border-radius:1rem;
+}
+
+/*Bordas e transições de largura das imagens*/
+
+figure img{
+  border-radius:1rem;
+  border:2px solid antiquewhite;
+  width: 300px;
+  height: 300px;
+  transition: width 2s;
+}
+
+/*Transição passando o mouse*/
+
+figure img:hover{
+   width: 500px;
+}
+
+/*Legenda das imagens*/
+
+#Legenda{
+  display: flex;
+  justify-content: center;
+  font-size: 1.5rem;
+  text-decoration: underline;
+}
+
+/*Seção que comporta os articles, que subdividem a página*/
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 2rem 1.5rem 3rem 1.5rem;
+}
+
+/*Estilização dos quadrados que possuem o conteúdo do site*/
+
+article {
+  background: antiquewhite;
+  border-radius: 1.5rem;
+  padding: 4rem;
+  box-shadow: 0 16px 32px lightgray;
+}
+
+article h2 {
+  margin-bottom: 0.75rem;
+  color: sienna;
+  font-size: 2.5rem;
+  letter-spacing: 0.08em;
+}
+
+article p {
+  color: saddlebrown;
+  line-height: 1.8;
+  font-size: 1.5rem;
+}
+
+.Barradecorativa {
+  width: 6rem;
+  height: 0.25rem;
+  margin: 1.5rem auto 0rem;
+  background: linear-gradient(to right, sienna, saddlebrown);
+  border-radius: 1000px;
+}
+
+/*Estilização das listas com tópicos*/
+
+#Lista{
+  display: flex;
+  flex-direction:row;
+  font-size: 1.5rem;
+  gap: 2rem;
+  padding: 1rem;
+  line-height: 1.8;
+  border-radius: 5px;
+  background: linear-gradient(to right, #3b2416, #7a4b2b);
+  color: antiquewhite;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  margin: 2rem;
+}
+
+/*Seção final do site, com contatos*/
+
+footer{
+  place-items: center;
+  flex-wrap: wrap;
+  font-size: 2rem;
+  padding-bottom: 2rem;
+}
+
+/*Links e conteúdos adicionais no final*/
+
+.Complementos{
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  font-size: 2rem;
+  padding: 2rem;
+}
+
+/*Article mais chamativo*/
+
+.Artigos{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: antiquewhite;
+  border:0.5rem solid sienna;
+  border-radius: 1.5rem;
+  padding: 4rem;
+  box-shadow: 0 32px 64px saddlebrown;
+  font-size: 2rem;
+}
+
+/*Links do final da página*/
+
+.Artigos a{
+  color: sienna;
+  text-decoration:underline;
+  letter-spacing: 0.2rem;
+  text-shadow: 1px 1px snow, 2px 2px saddlebrown;
+}
+
+
+/*Estilização do conteúdo interno do footer*/
+
+.Contatos{
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  font-size: 1.25rem;
+}
